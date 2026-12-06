@@ -1,0 +1,28 @@
+# Bağımlılıklar
+node_modules/
+
+# Derleme çıktısı
+dist/
+dist-ssr/
+
+# Ortam değişkenleri
+.env
+.env.*
+!.env.example
+
+# Editör / işletim sistemi
+.vscode/*
+!.vscode/extensions.json
+.idea/
+.DS_Store
+Thumbs.db
+
+# Günlükler
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Vite
+.vite/
